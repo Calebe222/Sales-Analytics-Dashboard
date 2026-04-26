@@ -2,8 +2,7 @@
 
 Dashboard interativo de análise de vendas desenvolvido com **Python**, utilizando o framework **Dash** e a biblioteca **Plotly**. O projeto permite visualizar métricas de desempenho de consultores, equipes e eficácia de propaganda com suporte a temas dinâmicos.
 
-![Dashboard Preview](image_a8c06f.jpg) 
-*(Dica: Renomeie sua imagem para 'dashboard.png' e atualize este link se quiser que ela apareça no GitHub)*
+![Dashboard Preview](dashboard.jpg) 
 
 ## 🚀 Funcionalidades
 
